@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the article and this repository."
+title: "UHPC route-dependence: data and analysis code"
+version: 2.0.0
+date-released: 2026-12-22
+license: MIT
+repository-code: "https://github.com/tabani1592/uhpc-route-dependence"
+authors:
+  - family-names: Tabani
+    given-names: Ahmadullah
+    affiliation: "Visvesvaraya National Institute of Technology, Nagpur"
+    orcid: "https://orcid.org/0009-0009-2176-9269"
+  - family-names: Biswas
+    given-names: Rahul
+    affiliation: "Visvesvaraya National Institute of Technology, Nagpur"

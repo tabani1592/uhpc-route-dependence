@@ -1,0 +1,5 @@
+route,studies,mixtures,dur_h_range,dur_missing,chg_fixed_25_7,worse_fixed,chg_duration_scaled,worse_scaled,breakeven_gain_pct,material_co2_median,illustrative
+Autoclave,2,4,6-8,0,-17.0,0,-19.6,0,0.4,715.6,True
+Oven/dry heat,3,10,24-96,0,-23.7,0,-23.8,0,2.9,657.8,True
+Steam/hot 40-79C,1,1,48-48,0,-26.4,0,-27.2,0,2.0,850.4,False
+Steam/hot >=80C,12,42,10-72,20,-7.2,1,-8.6,1,2.6,850.4,False

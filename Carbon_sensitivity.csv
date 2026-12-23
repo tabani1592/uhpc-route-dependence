@@ -1,0 +1,21 @@
+scenario,median_change_pct,studies,studies_worse,energy_share_pct
+Adopted factors,-8.6,12,1,2.6
+Cement_kg low (0.735),-8.2,12,1,2.9
+Cement_kg high (0.85),-8.7,12,1,2.6
+SF_kg low (0.004),-8.5,12,1,2.6
+SF_kg high (0.35),-8.8,12,1,2.6
+Sand_kg low (0.0025),-8.6,12,1,2.6
+Sand_kg high (0.0117),-8.7,12,1,2.6
+SP_kg low (0.72),-8.6,12,1,2.6
+SP_kg high (3.09),-8.6,12,1,2.3
+Fibre_kg low (1.49),-8.6,12,1,2.6
+Fibre_kg high (2.31),-8.6,12,1,2.4
+FlyAsh_kg low (0.008),-8.6,12,1,2.6
+FlyAsh_kg high (0.05),-8.6,12,1,2.6
+Analyst-selected factors x0.5,-8.3,12,1,2.7
+Analyst-selected factors x2,-8.6,12,1,2.6
+All factors low,-8.2,12,1,2.9
+All factors high,-9.0,12,1,2.0
+Curing energy x0.5,-9.4,12,0,1.3
+Curing energy x2,-4.8,12,3,5.3
+"All low, energy x2",-3.9,12,3,5.8

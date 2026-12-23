@@ -1,0 +1,6 @@
+analysis,k,n,R,lo,hi,PI_newstudy_lo,PI_newstudy_hi,PI_newmix_lo,PI_newmix_hi,tau_study,var_mix,resid_var,var_refid
+A. Three-level (pairs in mixtures in studies) - headline,19,125,1.1416,1.0868,1.1992,0.9285,1.4037,0.9285,1.4037,0.0955,0.0,0.0045,
+B. Four-level: + shared-reference random effect,19,125,1.1401,1.0846,1.1985,0.9256,1.4044,0.8995,1.4451,0.0963,0.0,0.0018,0.0029
+"C. One value per shared reference (pairs averaged), three-level",19,90,1.1394,1.0851,1.1964,0.9301,1.3958,0.9298,1.3963,0.0938,0.0,0.0045,
+"D. One value per mixture, two-level (study)",19,64,1.1425,1.0866,1.2012,0.9239,1.4127,0.9239,1.4127,0.0982,,0.0025,
+"E. One value per study, t-interval of study means",19,19,1.1456,1.0893,1.2048,,,,,,,,

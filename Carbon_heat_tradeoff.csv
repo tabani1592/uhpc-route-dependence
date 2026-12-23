@@ -1,0 +1,13 @@
+curing_kgCO2_m3,route,median_change_pct,studies,studies_worse
+12.9,Autoclave,-18.4,2,0
+12.9,Oven/dry heat,-25.0,3,0
+12.9,Steam/hot 40-79C,-27.5,1,0
+12.9,Steam/hot >=80C,-8.9,12,0
+25.7,Autoclave,-17.0,2,0
+25.7,Oven/dry heat,-23.7,3,0
+25.7,Steam/hot 40-79C,-26.4,1,0
+25.7,Steam/hot >=80C,-7.2,12,1
+51.4,Autoclave,-14.1,2,0
+51.4,Oven/dry heat,-20.9,3,0
+51.4,Steam/hot 40-79C,-24.3,1,0
+51.4,Steam/hot >=80C,-2.3,12,3

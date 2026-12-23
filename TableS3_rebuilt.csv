@@ -1,0 +1,82 @@
+Paper_ID,search,mixtures,pairs,matched,families,unmatched
+G001,Search 3,5,100,100,Curing,0
+G002,Search 3,6,6,0,Curing,6
+G003,Search 3,5,15,0,Curing,15
+G004,Search 3,4,96,0,Curing,96
+G005,Search 3,2,12,0,Curing,12
+G006,Search 3,1,15,15,Curing,0
+G007,Search 3,4,8,8,Curing,0
+G009,Search 3,2,10,10,Curing,0
+G010,Search 3,5,30,30,Curing,0
+G012,Search 3,2,4,0,Curing,4
+G014,Search 3,14,14,0,Curing,14
+G015,Search 3,4,16,0,Curing,16
+G016,Search 3,4,32,0,Curing,32
+G017,Search 3,4,8,8,Curing,0
+G018,Search 3,2,26,26,Curing,0
+G019,Search 3,2,12,12,Curing,0
+G020,Search 3,7,28,0,Curing,28
+G021,Search 3,1,5,5,Specimen,0
+G022,Search 3,5,14,14,Specimen,0
+G025,Search 3,1,2,2,Specimen,0
+G030,Search 3,4,16,16,Curing,0
+G032,Search 3,1,1,0,Curing,1
+G034,Search 3,2,2,2,Test method,0
+G036,Search 3,1,1,1,Test method,0
+G045,Search 3,1,7,7,Curing,0
+G046,Search 3,4,8,0,Curing,8
+G047,Search 3,4,16,16,Curing,0
+G048,Search 3,6,24,0,Curing,24
+G049,Search 3,2,4,4,Specimen,0
+G050,Search 3,9,9,9,Curing,0
+G051,Search 3,1,14,14,Curing,0
+G052,Search 3,15,33,33,Curing,0
+G058,Search 3,2,4,4,Curing,0
+G059,Search 3,2,4,0,Curing,4
+G072,Search 3,10,10,10,Test method,0
+G073,Search 3,4,8,0,Curing,8
+G074,Search 3,4,8,8,Test method,0
+G075,Search 3,1,1,1,Test method,0
+G083,Search 3,1,15,0,Curing,15
+G086,Search 3,1,3,3,Specimen,0
+R01,Core set,1,11,8,"Curing, Specimen",3
+R02,Core set,9,42,0,Curing,42
+R03,Core set,1,1,1,Curing,0
+R08,Core set,1,6,6,Curing,0
+R17,Core set,3,3,3,Specimen,0
+R24,Core set,4,16,16,Specimen,0
+R26,Core set,1,4,4,"Specimen, Test method",0
+R29,Core set,5,5,0,Curing,5
+R30,Core set,2,2,2,Curing,0
+R35,Core set,5,5,0,Curing,5
+R41,Core set,5,15,15,Curing,0
+R45,Core set,4,16,16,Placement,0
+R51,Core set,7,7,7,Test method,0
+W024,Search 1,13,78,39,Curing,39
+W025,Search 1,4,4,4,Test method,0
+W041,Search 1,4,8,8,Specimen,0
+W084,Search 1,9,27,0,Curing,27
+W086,Search 1,1,12,12,Specimen,0
+W108,Search 1,9,9,9,Test method,0
+W110,Search 1,4,8,8,Curing,0
+W142,Search 1,5,19,19,Specimen,0
+W154,Search 1,17,510,510,Curing,0
+W172,Search 1,1,1,1,Curing,0
+W188,Search 1,7,21,21,Curing,0
+W237,Search 1,2,60,60,Curing,0
+W240,Search 1,2,4,4,Curing,0
+W244,Search 1,8,200,200,Specimen,0
+W249,Search 1,1,18,18,Curing,0
+W252,Search 1,1,12,12,Curing,0
+W276,Search 1,5,10,10,Curing,0
+W292,Search 1,5,75,75,Specimen,0
+W303,Search 1,4,40,40,Curing,0
+W308,Search 1,8,32,32,Curing,0
+W318,Search 1,3,9,9,Specimen,0
+W320,Search 1,3,3,3,Specimen,0
+W323,Search 1,4,16,16,Curing,0
+W324,Search 1,5,20,20,Curing,0
+W325,Search 1,6,18,0,Curing,18
+W340,Search 1,1,8,8,Curing,0
+W357,Search 1,1,3,3,Curing,0
+TOTAL,,336,1999,1577,,422

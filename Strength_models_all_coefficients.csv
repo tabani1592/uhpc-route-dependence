@@ -1,0 +1,27 @@
+,model,coef,SE,p
+Intercept,M1 log age,4.1523,0.0543,0.0
+Paper_ID Var,M1 log age,,,0.0017
+Intercept,M2 + composition,4.0617,0.0593,0.0
+Paper_ID Var,M2 + composition,,,0.0025
+la,M2 + composition,0.2002,0.0094,0.0
+mixv Var,M2 + composition,,,0.9215
+sf,M2 + composition,0.0629,0.0379,0.0974
+Intercept,M3 + route,4.0614,0.0497,0.0
+Paper_ID Var,M3 + route,,,0.0013
+cold,M3 + route,-0.3695,0.0269,0.0
+heat,M3 + route,0.2943,0.0288,0.0
+Intercept,M4 composition + route,3.9692,0.0579,0.0
+Paper_ID Var,M4 composition + route,,,0.0277
+cold,M4 composition + route,-0.3712,0.0265,0.0
+heat,M4 composition + route,0.2942,0.0285,0.0
+la,M4 composition + route,0.2027,0.0081,0.0
+mixv Var,M4 composition + route,,,0.5768
+sf,M4 composition + route,0.0548,0.0378,0.1474
+Intercept,M5 + heat×SF,3.9547,0.0577,0.0
+Paper_ID Var,M5 + heat×SF,,,0.0229
+cold,M5 + heat×SF,-0.3707,0.0263,0.0
+heat,M5 + heat×SF,0.3098,0.0286,0.0
+heat:sf,M5 + heat×SF,0.1196,0.032,0.0002
+la,M5 + heat×SF,0.2039,0.0081,0.0
+mixv Var,M5 + heat×SF,,,0.5593
+sf,M5 + heat×SF,0.0302,0.0382,0.4284

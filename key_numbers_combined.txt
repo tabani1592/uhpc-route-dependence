@@ -1,0 +1,338 @@
+Input file: data/UHPC_master_data.xlsx
+Value rows 3505 | mixes 536 | contrast groups 851
+Route pairs rebuilt: 1999 pairs, 80 studies, 336 mixtures | saved sheet has 1999 pairs
+             pairs  studies
+family                     
+Curing        1559       56
+Placement       16        1
+Specimen       380       16
+Test method     44        9
+
+CARBON: material intensity 203 mixes, 51 studies; median 5.29 kg CO2/m3/MPa; r(fc, intensity) = -0.57
+ curing_kgCO2_m3            route  median_change_pct  studies  studies_worse
+            12.9        Autoclave              -18.4        2              0
+            12.9    Oven/dry heat              -25.0        3              0
+            12.9 Steam/hot 40-79C              -27.5        1              0
+            12.9  Steam/hot >=80C               -8.9       12              0
+            25.7        Autoclave              -17.0        2              0
+            25.7    Oven/dry heat              -23.7        3              0
+            25.7 Steam/hot 40-79C              -26.4        1              0
+            25.7  Steam/hot >=80C               -7.2       12              1
+            51.4        Autoclave              -14.1        2              0
+            51.4    Oven/dry heat              -20.9        3              0
+            51.4 Steam/hot 40-79C              -24.3        1              0
+            51.4  Steam/hot >=80C               -2.3       12              3
+
+DESCRIPTIVE (values at 28 d or later, or age not stated)
+Compressive: 1280 values, 107 studies, 482 mixes; median 134.3, IQR 112.4-153.0, range 52.1-265.0
+Flexural   : 528 values, 52 studies; median 22.0, IQR 16.8-27.9, range 4.5-76.5
+Direct tens: 132 values, 25 studies; median 9.1, IQR 6.8-11.6, range 2.0-20.9
+Below 150 MPa: 911 (71%);  studies never reaching 150: 47 ; never reaching 120: 11
+Compressive by curing class: {'Ambient/water': (np.float64(129.0), 539, 76), 'Heat-cured': (np.float64(142.0), 594, 55), 'Cold-cured': (np.float64(116.6), 51, 6), 'Not reported': (np.float64(141.2), 96, 17)}
+Direct tension by curing class: {'Ambient/water': np.float64(7.2), 'Not reported': np.float64(7.0), 'Heat-cured': np.float64(10.9)}
+Modulus: 38 values, 9 studies; E/Graybeal 1.01 ; E/fib 0.85 ; share fib overestimates 0.84
+Indirect vs direct: 44 comparisons, 9 studies; ratio 0.97 - 8.7
+Ratio DT/C: median 0.061, 72 mixes, 19 studies
+Ratio SP/C: median 0.120, 46 mixes, 10 studies
+Ratio F/C: median 0.165, 195 mixes, 49 studies
+Within-study fibre series C: 29 series, ratio 0.91-1.82, median 1.22
+Within-study fibre series F: 19 series, ratio 0.79-4.29, median 1.76
+Within-study fibre series DT: 5 series, ratio 1.19-2.20, median 1.63
+Studies by number of properties reported: {1: 47, 2: 50, 3: 11, 4: 6} | studies with any value: 114
+
+Figures written: fig2, fig3, fig4, fig6, fig7, fig8, fig10, fig13, carbon
+
+[A1] TABLE 2, ALL AGES (sensitivity): three-level model (R; CI only k>=5, t(k-1); PI only k>=10)  +  old median-of-medians (MoM, 10,000 draws)
+                                      row  k  mixtures  pairs study_range  MoM  MoM_lo  MoM_hi    R  tau_study  sd_mix  sd_resid   lo   hi  PI_lo  PI_hi                      note
+                 Heat ≥80 °C, compressive 23        73    210   1.04-1.89 1.18    1.11    1.39 1.27       0.14    0.00      0.16 1.19 1.36   0.95   1.70                       NaN
+Heat ≥80 °C, compressive, age not matched 15        86    126   1.05-2.11 1.21    1.14    1.29 1.23       0.10    0.06      0.07 1.16 1.31   0.95   1.59                       NaN
+               Heat 40–79 °C, compressive  7        40     85   1.05-1.47 1.18    1.07    1.40 1.21       0.11    0.00      0.11 1.08 1.36    NaN    NaN                       NaN
+            Oven or dry heat, compressive  5        18     36   1.01-1.77 1.36    1.01    1.77 1.37       0.17    0.00      0.16 1.09 1.72    NaN    NaN                       NaN
+                   Autoclave, compressive  3         9     24   1.19-1.56 1.19    1.19    1.56 1.31       0.15    0.00      0.15  NaN  NaN    NaN    NaN                       NaN
+                    Heat ≥80 °C, flexural 12        45     98   0.66-1.36 1.14    1.07    1.16 1.10       0.12    0.18      0.15 0.98 1.23   0.67   1.81                       NaN
+              Heat ≥80 °C, direct tensile  3         3      3   1.07-1.37 1.30    1.07    1.37  NaN        NaN     NaN       NaN  NaN  NaN    NaN    NaN                       NaN
+           Heat ≥80 °C, splitting tensile  2         3      3   1.15-1.38 1.26    1.15    1.38  NaN        NaN     NaN       NaN  NaN  NaN    NaN    NaN                       NaN
+                  Heat 40–79 °C, flexural  2         9     18   0.89-1.19 1.03    0.89    1.19 1.00       0.20    0.07      0.10  NaN  NaN    NaN    NaN                       NaN
+            Heat 40–79 °C, direct tensile  1         1      1   1.29-1.29 1.29     NaN     NaN  NaN        NaN     NaN       NaN  NaN  NaN    NaN    NaN                       NaN
+         Heat 40–79 °C, splitting tensile  2         7     13   1.12-1.19 1.16    1.12    1.19 1.13       0.05    0.02      0.06  NaN  NaN    NaN    NaN                       NaN
+            Autoclave, flexural (any age)  5        13     65   0.74-1.76 1.07    0.74    1.76 1.09       0.31    0.11      0.10 0.73 1.64    NaN    NaN                       NaN
+          Curing below 15 °C, compressive  6        27    210   0.60-1.00 0.77    0.63    0.91 0.66       0.35    0.20      0.41 0.43 1.01    NaN    NaN                       NaN
+             Curing below 15 °C, flexural  4        21    184   0.68-0.87 0.75    0.68    0.87 0.74       0.35    0.01      0.40  NaN  NaN    NaN    NaN                       NaN
+                       Heat ≥80 °C, SF 0%  1         5     40   1.05-1.05 1.05     NaN     NaN  NaN        NaN     NaN       NaN  NaN  NaN    NaN    NaN                       NaN
+                   Heat ≥80 °C, SF >0–15%  3         9     30   1.12-1.70 1.13    1.12    1.70 1.32       0.21    0.00      0.15  NaN  NaN    NaN    NaN                       NaN
+                     Heat ≥80 °C, SF ≥15%  9        28     65   1.09-1.58 1.34    1.10    1.47 1.35       0.05    0.02      0.21 1.24 1.47    NaN    NaN                       NaN
+                   Heat ≥80 °C, w/b ≤0.18 10        28     46   1.07-1.58 1.24    1.11    1.50 1.30       0.14    0.01      0.10 1.17 1.45   0.94   1.81                       NaN
+              Heat ≥80 °C, w/b >0.18–0.22  6        24    112   1.05-1.77 1.22    1.07    1.56 1.28       0.16    0.00      0.18 1.07 1.54    NaN    NaN                       NaN
+                   Heat ≥80 °C, w/b >0.22  1         1      2   1.31-1.31 1.31     NaN     NaN  NaN        NaN     NaN       NaN  NaN  NaN    NaN    NaN                       NaN
+          Heat ≥80 °C, reference <120 MPa 17        48    139   1.05-1.89 1.34    1.18    1.46 1.37       0.13    0.00      0.17 1.26 1.49   1.02   1.84                       NaN
+       Heat ≥80 °C, reference 120–150 MPa 14        33     61   1.02-1.47 1.13    1.10    1.22 1.16       0.11    0.01      0.05 1.09 1.24   0.91   1.47                       NaN
+          Heat ≥80 °C, reference ≥150 MPa  5         6     10   0.98-1.18 1.03    0.98    1.18 1.06       0.07    0.00      0.03 0.96 1.16    NaN    NaN                       NaN
+                Flexural ÷ direct tension  8        32     32   1.89-5.31 2.49    2.38    2.84 2.69       0.28    0.19      0.22 2.03 3.57    NaN    NaN                       NaN
+               Splitting ÷ direct tension  2         5      5   1.62-2.30 1.93    1.62    2.30 1.90       0.24    0.02      0.10  NaN  NaN    NaN    NaN                       NaN
+                    DEWS ÷ direct tension  1         7      7   1.32-1.32 1.32     NaN     NaN  NaN        NaN     NaN       NaN  NaN  NaN    NaN    NaN                       NaN
+           Other cube sizes ÷ 100 mm cube  7        24    133   0.97-1.28 1.02    1.00    1.07 0.99       0.00    0.10      0.25 0.91 1.07    NaN    NaN two-level (tau_study = 0)
+                   Cylinder ÷ 100 mm cube  7        24    193   0.84-1.17 1.01    0.84    1.03 0.98       0.12    0.04      0.14 0.86 1.11    NaN    NaN                       NaN
+           Prism ÷ 100 mm cube or nearest  2         5      9   0.78-1.06 0.91    0.78    1.06 0.92       0.21    0.00      0.04  NaN  NaN    NaN    NaN                       NaN
+                           Sprayed ÷ cast  1         4     16   1.03-1.03 1.03     NaN     NaN  NaN        NaN     NaN       NaN  NaN  NaN    NaN    NaN                       NaN
+Overlap check: reference strata mixtures = 87 vs H80 mixtures = 73 | mixtures in >1 reference stratum = 11
+
+[B] Reporting-completeness index: studies with score >=4 = 11 of 80
+                             subset  k  mixtures  pairs    R   lo   hi  MoM study_range
+                     All (headline) 23        73    210 1.27 1.19 1.36 1.18   1.04-1.89
+                   Test age >= 28 d 19        64    125 1.14 1.09 1.20 1.11   0.99-1.47
+Reference water/moist/standard only 20        69    197 1.26 1.17 1.36 1.15   1.04-1.89
+  Reference air/sealed/natural only  1         1      2  NaN  NaN  NaN 1.47   1.47-1.47
+              No figure-read values  8        20     30 1.31 1.12 1.52 1.21   1.07-1.89
+            Completeness index >= 4  5        18     46 1.31 1.11 1.55 1.12   1.10-1.39
+      Without study with most pairs 22        68    170 1.28 1.20 1.37 1.22   1.04-1.89
+             Only studies stating T 21        66    198 1.26 1.17 1.35 1.13   1.04-1.89
+           Only studies stating dur  3         8      9 1.21  NaN  NaN 1.12   1.10-1.47
+           Only studies stating age 22        72    208 1.27 1.18 1.36 1.15   1.04-1.89
+          Only studies stating size 15        53    159 1.31 1.19 1.44 1.31   1.05-1.89
+           Only studies stating std  4        16     49 1.43  NaN  NaN 1.36   1.11-1.58
+             Only studies stating n  4        12     41 1.39  NaN  NaN 1.36   1.11-1.47
+Ref-type counts in H80 pairs: {'water': 197, 'other': 11, 'air': 2} | largest study: G001 40 pairs
+Leave-one-study-out R range: 1.254 - 1.283
+
+[C] Oldham (lnR on mean of logs): slope -0.685 SE 0.07 p 0.0
+    log H on log A: slope 0.309 SE 0.033 | test slope=1: z -20.71 p 0.0
+    naive lnR on log A slope (for reference): -0.691
+
+[D] Cube: lnR ~ log(size/100): 133 pairs, 7 studies | intercept -0.036 | slope -0.022 SE 0.114 p 0.845 | sizes [40.0, 50.0, 51.0, 70.0, 70.7, 150.0]
+
+[D] Cylinder: lnR ~ log(size/100): 192 pairs, 6 studies | intercept -0.061 | slope -0.082 SE 0.075 p 0.2751 | sizes [30.0, 36.0, 40.0, 50.0, 51.0, 75.0, 76.0, 100.0, 102.0, 150.0]
+
+[E] PAIR-LEVEL MODEL: 369 pairs, 26 studies, 110 mixtures; study SD 0.156 | mixture var 0.0004 | resid 0.0188
+                              MixedLM_coef  MixedLM_SE  MixedLM_p  ClusterOLS_coef  ClusterOLS_SE  ClusterOLS_p_t(k-1)  LOO_min  LOO_max
+Intercept                            0.205       0.052      0.000            0.208          0.023                0.000    0.173    0.226
+Paper_ID Var                           NaN         NaN      0.000              NaN            NaN                  NaN      NaN      NaN
+heat[T.Autoclave]                   -0.033       0.068      0.627           -0.009          0.089                0.924   -0.094    0.060
+heat[T.Autoclave]:sfc                0.127       0.063      0.044            0.180          0.103                0.095    0.029    0.250
+heat[T.Oven/dry heat]                0.212       0.098      0.031            0.144          0.072                0.059    0.122    0.292
+heat[T.Oven/dry heat]:sfc           -0.118       0.082      0.151           -0.124          0.050                0.021   -0.177   -0.050
+heat[T.Steam/hot 40-79C]            -0.050       0.044      0.252           -0.048          0.063                0.453   -0.097   -0.027
+heat[T.Steam/hot 40-79C]:sfc        -0.033       0.037      0.377           -0.026          0.049                0.591   -0.051    0.085
+mix Var                                NaN         NaN      0.863              NaN            NaN                  NaN      NaN      NaN
+sfc                                  0.077       0.049      0.116            0.083          0.013                0.000    0.037    0.097
+um                                  -0.051       0.074      0.489           -0.051          0.086                0.559   -0.100   -0.028
+wbc                                  0.010       0.037      0.789           -0.019          0.040                0.644   -0.042    0.041
+Pairs per study (top 3): {'G001': 80, 'G004': 48, 'W237': 30}
+
+[F] LOG-STRENGTH MODELS: 929 values, 28 studies, 127 mixtures
+Rows per study (top 3): {'W154': 425, 'G001': 105, 'W303': 48}
+                               model   coef     SE      p
+Intercept                 M1 log age  4.152  0.054  0.000
+Paper_ID Var              M1 log age    NaN    NaN  0.002
+Intercept           M2 + composition  4.062  0.059  0.000
+Paper_ID Var        M2 + composition    NaN    NaN  0.003
+la                  M2 + composition  0.200  0.009  0.000
+mixv Var            M2 + composition    NaN    NaN  0.922
+sf                  M2 + composition  0.063  0.038  0.097
+Intercept                 M3 + route  4.061  0.050  0.000
+Paper_ID Var              M3 + route    NaN    NaN  0.001
+cold                      M3 + route -0.370  0.027  0.000
+heat                      M3 + route  0.294  0.029  0.000
+Intercept     M4 composition + route  3.969  0.058  0.000
+Paper_ID Var  M4 composition + route    NaN    NaN  0.028
+cold          M4 composition + route -0.371  0.027  0.000
+heat          M4 composition + route  0.294  0.029  0.000
+la            M4 composition + route  0.203  0.008  0.000
+mixv Var      M4 composition + route    NaN    NaN  0.577
+sf            M4 composition + route  0.055  0.038  0.147
+Intercept               M5 + heat×SF  3.955  0.058  0.000
+Paper_ID Var            M5 + heat×SF    NaN    NaN  0.023
+cold                    M5 + heat×SF -0.371  0.026  0.000
+heat                    M5 + heat×SF  0.310  0.029  0.000
+heat:sf                 M5 + heat×SF  0.120  0.032  0.000
+la                      M5 + heat×SF  0.204  0.008  0.000
+mixv Var                M5 + heat×SF    NaN    NaN  0.559
+sf                      M5 + heat×SF  0.030  0.038  0.428
+M5 cluster-robust OLS (t, k-1 df):
+            coef     SE      p
+Intercept  4.081  0.113  0.000
+la         0.165  0.063  0.014
+wb        -0.024  0.099  0.810
+sf        -0.036  0.041  0.377
+vf         0.105  0.028  0.001
+heat       0.251  0.079  0.004
+cold      -0.327  0.029  0.000
+heat:sf    0.164  0.053  0.005
+M5 leave-one-study-out ranges: heat 0.238 - 0.356 | sf -0.001 - 0.043 | heat:sf 0.031 - 0.142
+M5 without largest study: heat 0.303 | sf -0.001 | heat:sf 0.112 p 0.0
+
+[G] DOSE-RESPONSE: 226 pairs, 21 studies; T range 45-100 °C, duration 8-72 h; studies with >1 temperature: 6, with >1 duration: 2
+               coef     lo     hi      p
+Intercept     0.138  0.060  0.217  0.001
+Paper_ID Var    NaN  0.802  4.998  0.007
+Tc_b          0.030 -0.036  0.097  0.367
+Tc_w          0.006 -0.003  0.015  0.215
+ld_b          0.029 -0.049  0.108  0.466
+ld_w         -0.015 -0.053  0.022  0.418
+corr(T, log duration) across pairs: -0.04
+
+[H] FACTORIAL at 28 d only: 8 studies (sums of squares from balanced two-way cell means, one mean per cell)
+Paper_ID design  mix  cur  inter
+    G001  5 x 4 89.0  0.0   11.0
+    G010  5 x 2 54.0 45.0    0.0
+    G017  4 x 2 46.0 22.0   32.0
+    G019  2 x 4  2.0 97.0    1.0
+     R41  5 x 2 45.0 53.0    2.0
+    W024 13 x 2 37.0 61.0    2.0
+    W154 17 x 5 42.0 49.0    9.0
+    W237  2 x 3 95.0  5.0    0.0
+Medians  mixture 45 | curing 47 | mixture×curing 2
+[A] TABLE 2 MAIN (age-matched, test age >= 28 d) with all-ages columns; CI k>=5, PI k>=10
+                               row  k  mixtures  pairs    R   lo   hi  PI_lo  PI_hi study_range  k_allages  R_allages  lo_allages  hi_allages
+            Autoclave, compressive  3         9     18 1.23  NaN  NaN    NaN    NaN   1.15-1.36          3       1.31         NaN         NaN
+               Autoclave, flexural  1         2      6  NaN  NaN  NaN    NaN    NaN   1.21-1.21          1        NaN         NaN         NaN
+   Curing below 15 °C, compressive  6        27     51 0.84 0.72 0.96    NaN    NaN   0.77-1.00          6       0.66        0.43        1.01
+      Curing below 15 °C, flexural  3        20     39 0.85  NaN  NaN    NaN    NaN   0.76-0.94          4       0.74         NaN         NaN
+        Heat 40–79 °C, compressive  5        34     49 1.12 0.96 1.31    NaN    NaN   0.99-1.40          7       1.21        1.08        1.36
+           Heat 40–79 °C, flexural  2         9     14 0.95  NaN  NaN    NaN    NaN   0.89-1.06          2       1.00         NaN         NaN
+  Heat 40–79 °C, splitting tensile  1         6      6  NaN  NaN  NaN    NaN    NaN   1.04-1.04          2       1.13         NaN         NaN
+                Heat ≥80 °C, SF 0%  1         5     20  NaN  NaN  NaN    NaN    NaN   0.99-0.99          1        NaN         NaN         NaN
+            Heat ≥80 °C, SF >0–15%  2         4     13 1.05  NaN  NaN    NaN    NaN   1.05-1.13          3       1.32         NaN         NaN
+              Heat ≥80 °C, SF ≥15%  9        28     40 1.20 1.10 1.31    NaN    NaN   1.08-1.47          9       1.35        1.24        1.47
+          Heat ≥80 °C, compressive 19        64    125 1.14 1.09 1.20   0.93   1.40   0.99-1.47         23       1.27        1.19        1.36
+       Heat ≥80 °C, direct tensile  1         1      1  NaN  NaN  NaN    NaN    NaN   1.30-1.30          3        NaN         NaN         NaN
+             Heat ≥80 °C, flexural 12        45     65 1.05 0.95 1.16   0.66   1.67   0.65-1.29         12       1.10        0.98        1.23
+Heat ≥80 °C, reference 120–150 MPa 14        33     59 1.16 1.08 1.23   0.90   1.48   1.02-1.47         14       1.16        1.09        1.24
+   Heat ≥80 °C, reference <120 MPa 11        32     56 1.17 1.08 1.28   0.88   1.57   0.99-1.45         17       1.37        1.26        1.49
+   Heat ≥80 °C, reference ≥150 MPa  5         6     10 1.06 0.96 1.16    NaN    NaN   0.98-1.18          5       1.06        0.96        1.16
+    Heat ≥80 °C, splitting tensile  1         2      2  NaN  NaN  NaN    NaN    NaN   1.15-1.15          2        NaN         NaN         NaN
+       Heat ≥80 °C, w/b >0.18–0.22  5        22     59 1.08 0.97 1.20    NaN    NaN   0.99-1.22          6       1.28        1.07        1.54
+            Heat ≥80 °C, w/b >0.22  1         1      1  NaN  NaN  NaN    NaN    NaN   1.09-1.09          1        NaN         NaN         NaN
+            Heat ≥80 °C, w/b ≤0.18  8        24     26 1.20 1.10 1.30    NaN    NaN   1.03-1.47         10       1.30        1.17        1.45
+     Oven or dry heat, compressive  5        18     20 1.32 1.05 1.67    NaN    NaN   1.01-1.77          5       1.37        1.09        1.72
+Mixtures in >1 reference stratum (28 d): 5
+Headline 28 d leave-one-study-out range: 1.126 - 1.151 | water/moist ref only: 1.126 | no figure-read: 1.154 k 5
+Oldham (28 d): slope -0.078 SE 0.064 p 0.2256
+
+[B] Pair model centring: w/b median 0.2 | SF median 13.0
+[B] Strength models, all fixed effects:
+          model   coef     SE     lo     hi      p
+Intercept    M1  4.152  0.054  4.046  4.259  0.000
+la           M1  0.200  0.010  0.181  0.219  0.000
+Intercept    M2  4.062  0.059  3.946  4.178  0.000
+la           M2  0.200  0.009  0.182  0.219  0.000
+wb           M2 -0.026  0.056 -0.137  0.084  0.641
+sf           M2  0.063  0.038 -0.011  0.137  0.097
+vf           M2  0.086  0.020  0.048  0.125  0.000
+Intercept    M3  4.061  0.050  3.964  4.159  0.000
+la           M3  0.202  0.008  0.186  0.218  0.000
+heat         M3  0.294  0.029  0.238  0.351  0.000
+cold         M3 -0.370  0.027 -0.422 -0.317  0.000
+Intercept    M4  3.969  0.058  3.856  4.083  0.000
+la           M4  0.203  0.008  0.187  0.219  0.000
+wb           M4 -0.024  0.053 -0.127  0.079  0.651
+sf           M4  0.055  0.038 -0.019  0.129  0.147
+vf           M4  0.090  0.020  0.052  0.129  0.000
+heat         M4  0.294  0.029  0.238  0.350  0.000
+cold         M4 -0.371  0.027 -0.423 -0.319  0.000
+Intercept    M5  3.955  0.058  3.842  4.068  0.000
+la           M5  0.204  0.008  0.188  0.220  0.000
+wb           M5 -0.028  0.052 -0.130  0.073  0.584
+sf           M5  0.030  0.038 -0.045  0.105  0.428
+vf           M5  0.089  0.019  0.053  0.126  0.000
+heat         M5  0.310  0.029  0.254  0.366  0.000
+cold         M5 -0.371  0.026 -0.422 -0.319  0.000
+heat:sf      M5  0.120  0.032  0.057  0.182  0.000
+Selection of the 929 rows: curing contrasts with compressive values and complete w/b, SF and fibre data; studies 28 of 68 compressive contrast studies; w/b range 0.116 - 0.266 | mixtures with w/b > 0.22: 10
+
+[C] Factorial 28 d, pooled sums of squares over the designs: mixture 46 % | curing 50 % | mixture×curing 4 %
+[C] Steam/hot pairs above 100 °C: 0 pairs | {}
+    their curing_type labels: {}
+
+[D] Table S3 rebuilt: studies 80 | mixtures 336 | pairs 1999 | age-matched 1577 | unmatched 422
+Studies per search: {'Search 3': 40, 'Search 1': 27, 'Core set': 13} | sum of per-study mixtures 336 (mixtures shared across contrasts counted once in total)
+Pairs by family and matched: {('Curing', False): 422, ('Curing', True): 1137, ('Placement', True): 16, ('Specimen', True): 380, ('Test method', True): 44}
+Contrast studies with zero pairs (in Contrast_groups but not in pairs): ['W226']
+Crossing 150 MPa [Heat >=80 C, matched, all ages]: 26 of 70 sub-150 mixtures (14 of 23 studies)
+Crossing 150 MPa [Any heat route, matched, all ages]: 33 of 108 sub-150 mixtures (16 of 29 studies)
+Crossing 150 MPa [Any heat route, matched, >=28 d]: 27 of 99 sub-150 mixtures (14 of 25 studies)
+Crossing 150 MPa [Any heat route, all pairs]: 83 of 202 sub-150 mixtures (29 of 48 studies)
+
+[E] CARBON (age-matched, >=28 d): change in kg CO2 per MPa vs the ambient twin; fixed 25.7 vs duration-scaled energy
+           route  studies  mixtures dur_h_range  dur_missing  chg_fixed_25_7  worse_fixed  chg_duration_scaled  worse_scaled  breakeven_gain_pct  material_co2_median  illustrative
+       Autoclave        2         4         6-8            0           -17.0            0                -19.6             0                 0.4                715.6          True
+   Oven/dry heat        3        10       24-96            0           -23.7            0                -23.8             0                 2.9                657.8          True
+Steam/hot 40-79C        1         1       48-48            0           -26.4            0                -27.2             0                 2.0                850.4         False
+ Steam/hot >=80C       12        42       10-72           20            -7.2            1                 -8.6             1                 2.6                850.4         False
+Material CO2 of these mixes: median 696 range 227 - 1008 kg/m3
+
+[F] Compressive values (>=28 d or age NR) by specimen type:
+          values  studies  median  below150_pct  study_weighted_median
+shape                                                                 
+Cube         746       54   128.4          76.1                  130.1
+Cylinder     145       12   143.5          57.2                  142.4
+Other/NR     240       44   140.2          64.2                  144.0
+Prism        149        9   141.0          71.1                  149.2
+
+Fig. 5 written: filled circle + black line = three-level estimate with 95% CI (k >= 5); open diamond = median of study medians (k < 5); grey bar = range of study medians
+[R1] Headline (heat >=80 C, compressive, age-matched, >=28 d): 125 pairs, 64 mixtures, 90 distinct reference values, 19 studies; pairs per reference: max 2 , share of pairs sharing a reference 0.56
+                                                       analysis   n    R   lo  hi  PI_newstudy_lo  PI_newstudy_hi  PI_newmix_lo  PI_newmix_hi
+       A. Three-level (pairs in mixtures in studies) - headline 125 1.14 1.09 1.2            0.93            1.40          0.93          1.40
+                B. Four-level: + shared-reference random effect 125 1.14 1.08 1.2            0.93            1.40          0.90          1.45
+C. One value per shared reference (pairs averaged), three-level  90 1.14 1.09 1.2            0.93            1.40          0.93          1.40
+                    D. One value per mixture, two-level (study)  64 1.14 1.09 1.2            0.92            1.41          0.92          1.41
+              E. One value per study, t-interval of study means  19 1.15 1.09 1.2             NaN             NaN           NaN           NaN
+Variance components (A): {'tau_study': 0.0955, 'var_mix': 0.0, 'resid_var': 0.0045, 'var_refid': nan}
+[R1b] Heat >=80 C, flexural: R 1.05; PI new study 0.79-1.40; PI new mixture in new study 0.66-1.67
+[R1b] Reference <120 MPa: R 1.17; PI new study 0.89-1.54; PI new mixture in new study 0.88-1.57
+[R1b] Reference 120-150 MPa: R 1.16; PI new study 0.90-1.48; PI new mixture in new study 0.90-1.48
+
+[R2] Heat-curing factor by silica-fume share (model M5; 929 values, 28 studies):
+ SF_pct                  method  factor   lo   hi
+      0         mixed model (z)    1.14 1.03 1.26
+      0 cluster-robust (t, k-1)    1.01 0.87 1.16
+      5         mixed model (z)    1.21 1.12 1.31
+      5 cluster-robust (t, k-1)    1.09 0.96 1.24
+     10         mixed model (z)    1.28 1.21 1.36
+     10 cluster-robust (t, k-1)    1.18 1.03 1.36
+     15         mixed model (z)    1.36 1.29 1.44
+     15 cluster-robust (t, k-1)    1.29 1.09 1.51
+     20         mixed model (z)    1.45 1.35 1.55
+     20 cluster-robust (t, k-1)    1.40 1.14 1.70
+     25         mixed model (z)    1.54 1.40 1.68
+     25 cluster-robust (t, k-1)    1.51 1.19 1.93
+     30         mixed model (z)    1.63 1.45 1.83
+     30 cluster-robust (t, k-1)    1.64 1.23 2.20
+SF range in data: 0.0 - 28.6 % ; heat-cured values by SF<10 / 10-20 / >20: [104, 89, 58]
+
+[R3] Factorial (8 designs at 28 d): pooled = sum of component SS / sum of total SS (weights = each design total SS): {'SS_mix': 45.8, 'SS_cur': 49.8, 'SS_int': 4.3} | equal-weight mean of design shares: {'SS_mix': 51.2, 'SS_cur': 41.7, 'SS_int': 7.2} | design SS_tot share of pooled total (%): [3.7, 0.3, 0.4, 7.2, 2.0, 41.1, 32.0, 13.3]
+
+[C1] Figure-read pairs in the headline set: 107 of 125 | studies with any: 14 of 19
+[C1] +/-3 MPa noise on figure-read values (300 reps): factor median 1.141, 2.5-97.5% 1.138-1.146
+[C1] Figure-read vs table-read pairs: difference -0.010 (SE 0.055, p 0.86)
+[C2] OLS heat:sf 0.164, CR1 p 0.0020; wild cluster bootstrap (Rademacher, null imposed, 999 draws) p 0.006; 28 clusters
+[C2] Leave-one-study-out heat:sf: min G001 0.031 | max W237 0.142
+[C3] Without studies R25, R13 and R14: removed 15 values; median 134.4 MPa; below 150 MPa 71%
+[C3] Undated values: 362 | dated only: 918 values, 88 studies, median 129.0 MPa, 78% below 150
+[C4] Headline pairs missing SF_pct_binder : 52 pairs, 9 studies
+[C4] Headline pairs missing wb_allbinder : 39 pairs, 6 studies
+[C4] Headline reference types: {'water': 119, 'other': 4, 'air': 2}
+[C5] Within-study acceleration: 11 studies, 158 pairs; early 1.45 -> late 1.12; difference -0.255 (SE 0.019)
+[C6] Other cube sizes, two-level fallback: 0.99 (0.91-1.07)
+
+[C7] Carbon sensitivity (Table S7):
+                     scenario  median_change_pct  studies  studies_worse  energy_share_pct
+              Adopted factors               -8.6       12              1               2.6
+        Cement_kg low (0.735)               -8.2       12              1               2.9
+        Cement_kg high (0.85)               -8.7       12              1               2.6
+            SF_kg low (0.004)               -8.5       12              1               2.6
+            SF_kg high (0.35)               -8.8       12              1               2.6
+         Sand_kg low (0.0025)               -8.6       12              1               2.6
+        Sand_kg high (0.0117)               -8.7       12              1               2.6
+             SP_kg low (0.72)               -8.6       12              1               2.6
+            SP_kg high (3.09)               -8.6       12              1               2.3
+          Fibre_kg low (1.49)               -8.6       12              1               2.6
+         Fibre_kg high (2.31)               -8.6       12              1               2.4
+        FlyAsh_kg low (0.008)               -8.6       12              1               2.6
+        FlyAsh_kg high (0.05)               -8.6       12              1               2.6
+Analyst-selected factors x0.5               -8.3       12              1               2.7
+  Analyst-selected factors x2               -8.6       12              1               2.6
+              All factors low               -8.2       12              1               2.9
+             All factors high               -9.0       12              1               2.0
+           Curing energy x0.5               -9.4       12              0               1.3
+             Curing energy x2               -4.8       12              3               5.3
+           All low, energy x2               -3.9       12              3               5.8

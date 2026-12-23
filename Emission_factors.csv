@@ -1,0 +1,13 @@
+,factor_kgCO2_per_kg,status
+Cement_kg,0.82,from cited source
+SF_kg,0.02,from cited source
+FlyAsh_kg,0.008,from cited source
+FA_kg,0.008,from cited source
+Slag_kg,0.083,assumed
+MK_kg,0.33,assumed
+Sand_kg,0.0025,from cited source
+QuartzPowder_kg,0.023,assumed
+Quartz_kg,0.023,assumed
+LimestonePowder_kg,0.01,assumed
+SP_kg,0.72,from cited source
+Fibre_kg,1.49,from cited source

@@ -1,0 +1,15 @@
+SF_pct,method,factor,lo,hi
+0,mixed model (z),1.139,1.029,1.262
+0,"cluster-robust (t, k-1)",1.006,0.869,1.163
+5,mixed model (z),1.209,1.119,1.307
+5,"cluster-robust (t, k-1)",1.091,0.958,1.243
+10,mixed model (z),1.284,1.209,1.364
+10,"cluster-robust (t, k-1)",1.185,1.033,1.358
+15,mixed model (z),1.363,1.289,1.442
+15,"cluster-robust (t, k-1)",1.286,1.093,1.512
+20,mixed model (z),1.447,1.352,1.549
+20,"cluster-robust (t, k-1)",1.396,1.143,1.704
+25,mixed model (z),1.536,1.404,1.681
+25,"cluster-robust (t, k-1)",1.515,1.187,1.932
+30,mixed model (z),1.631,1.452,1.832
+30,"cluster-robust (t, k-1)",1.644,1.229,2.199
